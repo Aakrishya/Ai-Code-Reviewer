@@ -1,0 +1,119 @@
+.page {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(52, 211, 153, 0.1), transparent 40%),
+    radial-gradient(circle at 80% 10%, rgba(59, 130, 246, 0.12), transparent 35%),
+    var(--bg);
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  border: 1px solid var(--border2);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.78rem;
+  color: var(--text2);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  color: var(--text2);
+  margin-bottom: 1.3rem;
+}
+
+.formCard,
+.resultCard {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.formCard {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.label {
+  font-size: 0.82rem;
+  color: var(--text2);
+}
+
+.editor {
+  min-height: 260px;
+  font-family: var(--font-mono);
+  resize: vertical;
+}
+
+.resultCard {
+  margin-top: 1rem;
+}
+
+.resultTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.score {
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.summary {
+  color: var(--text2);
+  margin: 0.6rem 0 1rem;
+}
+
+.clean {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--green);
+}
+
+.issues {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.issue {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: 0.75rem;
+}
+
+.issueTitle {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+  font-weight: 600;
+}
+
+.issueMeta {
+  color: var(--text2);
+  font-size: 0.78rem;
+  margin-bottom: 0.35rem;
+}
+
+.suggestion {
+  color: var(--yellow);
+}

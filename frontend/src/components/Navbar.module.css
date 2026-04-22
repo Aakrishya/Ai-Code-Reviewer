@@ -1,0 +1,22 @@
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 1.5rem; height: 54px;
+  background: rgba(10,11,15,0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+}
+.logo {
+  font-family: var(--font-display); font-size: 1.05rem; font-weight: 700;
+  display: flex; align-items: center; gap: 7px;
+  color: var(--text); background: none; cursor: pointer;
+  padding: 0; transition: opacity 0.15s;
+}
+.logo:hover { opacity: 0.8; }
+.logoIcon { color: var(--accent); font-size: 1.2rem; }
+.ai { color: var(--accent2); }
+
+.right { display: flex; align-items: center; gap: 4px; }
+.user { display: flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: var(--radius); }
+.avatar { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--border2); }
+.login { font-size: 0.82rem; color: var(--text2); }

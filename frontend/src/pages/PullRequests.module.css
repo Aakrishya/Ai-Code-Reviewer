@@ -1,0 +1,68 @@
+.page { min-height: 100vh; background: var(--bg); }
+.container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+.breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 1.5rem; font-size: 0.875rem;
+}
+.sep { color: var(--text3); }
+.repoName { color: var(--text2); font-family: var(--font-mono); font-size: 0.85rem; }
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;
+}
+.headerLeft { display: flex; align-items: center; gap: 12px; }
+.headerIcon { color: var(--accent2); }
+.title { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; letter-spacing: -0.02em; }
+.subtitle { font-size: 0.82rem; color: var(--text2); font-family: var(--font-mono); margin-top: 1px; }
+
+.tabs { display: flex; gap: 4px; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 3px; }
+.tab {
+  display: flex; align-items: center; gap: 6px;
+  padding: 0.4rem 0.9rem; border-radius: 7px;
+  font-size: 0.82rem; font-weight: 500;
+  color: var(--text2); background: transparent;
+  transition: all 0.15s;
+}
+.tab:hover { color: var(--text); }
+.tabActive { background: var(--bg3); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
+
+.list { display: flex; flex-direction: column; gap: 0; }
+
+.prCard {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-bottom: none;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.prCard:first-child { border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+.prCard:last-child { border-bottom: 1px solid var(--border); border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
+.prCard:only-child { border-radius: var(--radius-lg); border-bottom: 1px solid var(--border); }
+.prCard:hover { background: var(--bg3); }
+
+.prLeft { flex: 1; min-width: 0; }
+.prTop { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+.prTitle { font-size: 0.92rem; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prCard:hover .prTitle { color: var(--accent2); }
+
+.prMeta { display: flex; align-items: center; gap: 5px; font-size: 0.78rem; color: var(--text3); flex-wrap: wrap; }
+.prNum { color: var(--text3); font-family: var(--font-mono); }
+.metaDot { color: var(--text3); opacity: 0.4; }
+.branch { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text3); }
+
+.prRight { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.stats { display: flex; align-items: center; gap: 8px; }
+.additions { display: flex; align-items: center; gap: 3px; color: var(--green); font-size: 0.78rem; font-family: var(--font-mono); }
+.deletions { display: flex; align-items: center; gap: 3px; color: var(--red); font-size: 0.78rem; font-family: var(--font-mono); }
+.files { font-size: 0.78rem; color: var(--text3); }
+
+.loadState { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 4rem; color: var(--text2); font-size: 0.9rem; }
+
+.empty { text-align: center; padding: 5rem 2rem; }
+.emptyIcon { color: var(--text3); margin: 0 auto 1rem; display: block; }
+.empty h3 { font-size: 1.1rem; color: var(--text2); margin-bottom: 6px; }
+.empty p { font-size: 0.875rem; color: var(--text3); }
